@@ -1,0 +1,6 @@
+GET http://127.0.0.1:5000/route/v1/driving/-123.1814231,49.195113;-123.4309008,49.0159777?steps=true HTTP/1.1
+Host: router.project-osrm.org
+User-Agent: bytestream/1.0 (+http://www.bytestream.ai/)
+Accept: */*
+Accept-Encoding: gzip, deflate, br
+Connection: keep-alive

@@ -5,10 +5,8 @@ import arcjet, {
     EmailOptions,
     shield,
     slidingWindow,
-    tokenBucket,
     validateEmail,
 } from '@arcjet/node';
-import { findIp } from '@arcjet/ip';
 import { config } from '../utils/config';
 
 if (!config.ARCJET_KEY) throw new Error('ARCJET_KEY is missing');
@@ -32,7 +30,7 @@ const laxRateLimitSettings = {
 
 const emailSettings = {
     mode: 'LIVE',
-    block: ['DISPOSABLE', 'INVALID', 'NO_MX_RECORDS', "FREE"],
+    block: ['DISPOSABLE', 'INVALID', 'NO_MX_RECORDS'],
 } as EmailOptions;
 
 const loginRateLimitSettings = {

@@ -6,9 +6,23 @@ export {
     passkey,
     jwks,
     twoFactor,
+    provider,
+    clientProfile,
     userRelations,
     sessionRelations,
     accountRelations,
     passkeyRelations,
-    twoFactorRelations
+    twoFactorRelations,
+    providerRelations,
+    clientProfileRelations,
 } from "@/drizzle/models/users";
+
+// export {
+//     wallets,
+//     jobEscrows,
+//     transactions,
+//     transactionRelations,
+//     escrowRelations,
+//     walletRelations,
+// } from "@/drizzle/models/escrow";
+

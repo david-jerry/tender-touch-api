@@ -15,6 +15,15 @@ export class UsersService {
         private readonly db: NodePgDatabase<typeof schemas>,
     ) { }
 
+    async registerCleaner(userId: string) {
+        const [user] = await this.db
+            .update(schemas.user)
+            .set({ role: "cleaner" })
+            .where(eq(schemas.user.id, userId)).returning();
+            
+        return user;
+    }    
+
     async uploadUserAvatar(file: Express.Multer.File, session: UserSession) {
         if (!session?.user?.id) {
             throw new UnauthorizedException('User not authenticated');

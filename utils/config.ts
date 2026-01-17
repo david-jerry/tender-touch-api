@@ -7,6 +7,7 @@ dotenv.config({
 });
 
 export const config = {
+    TITLE: process.env.TITLE || "Tender Touch API",
     NODE_ENV: process.env.NODE_ENV || "development",
     JWT_SECRET: process.env.JWT_SECRET || 'default_jwt_secret',
 
@@ -31,6 +32,10 @@ export const config = {
     CLOUDINARY_API: process.env.CLOUDINARY_API || 'default_cloudinary_api',
     CLOUDINARY_SECRET: process.env.CLOUDINARY_SECRET || 'default_cloudinary_secret',
 
+    FROM_EMAIL: process.env.FROM_EMAIL || "Tender Touch <mail@mailer.com>",
+
     NODE_MAILER_GMAIL_APP_USERNAME: process.env.NODE_MAILER_GMAIL_APP_USERNAME || "default_node_mailer_gmail_app_username",
     NODE_MAILER_GMAIL_APP_PASSWORD: process.env.NODE_MAILER_GMAIL_APP_PASSWORD || "default_node_mailer_gmail_app_password",
+
+    MAPBOX_API_KEY: process.env.MAPBOX_API_KEY || "default_mapbox_api_key",
 };
