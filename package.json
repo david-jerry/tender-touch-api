@@ -57,7 +57,7 @@
     "compression": "^1.8.1",
     "csrf-csrf": "^4.0.3",
     "dotenv": "^17.2.3",
-    "drizzle-orm": "^0.45.1",
+    "drizzle-orm": "^0.45.2",
     "express": "^5.2.1",
     "helmet": "^8.1.0",
     "inngest": "^3.47.0",
